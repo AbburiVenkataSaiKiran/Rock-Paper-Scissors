@@ -1,0 +1,111 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+h1{
+    background-color:#120D31;
+    height:10vh;
+    color:white;
+    text-align: center;
+    line-height: 10vh;
+}
+.heading{
+    display:flex;
+    justify-content: center;
+    gap:7.5rem;
+
+}
+.choice{
+    height: 20vh;
+    width:20vh;
+    border-radius:50%;
+    background-size: cover;
+    background-position: center ;
+    border:transparent solid 5px;
+}
+.choice:hover{
+    border-color: black;
+}
+.game{
+    display:flex;
+    height: 30vh;
+    gap:3rem;
+    justify-content: center;
+    align-items: center;
+}
+
+#Rock{
+    background-image:url("rock.png") ;
+}
+#Paper{
+    background-image:url("paper.png") ;
+}
+#Scissors{
+    background-image:url("scissors.png") ;
+}    
+
+.scores{
+    display: flex;
+    justify-content:center;
+    text-align: center;
+    font-weight:bolder;
+    font-size: 2rem;
+    gap:3rem;
+    margin: 2rem;
+}
+.pscore, .bscore{
+    font-size:3rem;
+}
+
+.reset{
+    font-size: medium;
+    margin-top: 1.5rem;
+    margin-left:1rem;
+    text-align: center;
+    font-weight: bolder;
+    button{
+        width:4rem;
+        height: 4rem;
+        border-radius: 50%;
+        font-size: 2rem;
+        color: aliceblue;
+        background-color: forestgreen;
+        border:#120D31 solid 2px;
+    }
+    
+}
+.ms{
+    text-align: center;
+    margin-top: 3rem;
+}
+.msg{
+    
+    font-size: 2rem;
+    text-align: center;
+    background-color: #120D31;
+    color:white;
+    display:inline;
+    padding: 0.5rem;
+}
+.select{
+    border:green solid 5px;
+}
+.btn{
+    display: flex;
+    justify-content:center;
+    gap: 2rem;
+}
+#newgame{
+    button{
+        background-color:#120D31;
+    }
+}
+.win{
+    background-color:green;
+}
+.lose{
+    background-color:red;
+}
+.draw{
+    background-color:blue;
+}

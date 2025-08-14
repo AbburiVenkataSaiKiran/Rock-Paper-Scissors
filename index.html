@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <h1>Rock-Paper-Scissors</h1>
+    
+    <div class="game">
+        <div class="choice" id="Rock"></div>
+        <div class="choice" id="Paper"></div>
+        <div class="choice" id="Scissors"></div>
+    </div>
+    <div class="heading">
+        <h2>Rock</h2>
+        <h2>Paper</h2>
+        <h2>Scissors</h2>
+    </div>
+    <div class="ms">
+        <p class="msg">Choose your Move! </p>
+    </div>
+    <div class="scores">
+        <div >
+            <p class="pscore">0</p>
+            <p>You</p>
+        </div>
+        <div>
+            <p class="bscore">0</p>
+            <p>Bot</p>
+        </div>
+       
+    </div>
+    <div class="btn">
+        <div class="reset" id="newgame">
+            <button ><i class="fa-regular fa-hand-spock"></i></button>
+            <p>Try Again</p>
+        </div>
+        <div class="reset" id="reset">
+            <button ><i class="fa-solid fa-arrow-rotate-right"></i></button>
+            <p>Reset Scores</p>
+        </div>
+    </div>  
+       <script src="app.js"></script>
+</body>
+</html>
